@@ -26,15 +26,16 @@ The build generated a dist directory containing the website files and supporting
 3.	Named the bucket cs651-studyboard.
 4.	Selected the US East (Ohio) Region.
 5.	Configured the bucket for static website hosting.
-Screenshot 1: AWS S3 bucket overview.
-<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/2f3ba1e0-7fe9-4084-a5d8-cd209ae6c780" />
 
+Screenshot 1: AWS S3 bucket overview.
 
 
 4. Configuring Static Website Hosting
 In the bucket's Properties tab, static website hosting was enabled.
 The index document was configured as index.html, and bucket permissions were configured to allow public read access to the website files.
+
 Screenshot 2: Static website hosting configuration and endpoint URL.
+<img width="959" height="563" alt="image" src="https://github.com/user-attachments/assets/dbed296a-001c-4ace-8161-f90edb4cbbc5" />
 
 5. Uploading the Website
 The contents of the production dist directory were uploaded to the root of the S3 bucket.
@@ -42,7 +43,9 @@ The uploaded content includes:
 •	index.html, about.html and contact.html
 •	The app and login directories
 •	The assets, css and js directories
+
 Screenshot 3: S3 bucket Objects tab showing the uploaded website files and folders.
+<img width="959" height="550" alt="image" src="https://github.com/user-attachments/assets/118b14fd-c305-43e8-b04c-05569fa850c5" />
 
 6. Testing the Deployment
 The website was accessed through its public S3 endpoint.
