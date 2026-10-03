@@ -28,7 +28,7 @@ The build generated a dist directory containing the website files and supporting
 5.	Configured the bucket for static website hosting.
 
 Screenshot 1: AWS S3 bucket overview.
-
+<img width="959" height="563" alt="image" src="https://github.com/user-attachments/assets/8975657e-ed81-4072-b57d-c55e11161d15" />
 
 4. Configuring Static Website Hosting
 In the bucket's Properties tab, static website hosting was enabled.
@@ -45,13 +45,15 @@ The uploaded content includes:
 •	The assets, css and js directories
 
 Screenshot 3: S3 bucket Objects tab showing the uploaded website files and folders.
-<img width="959" height="550" alt="image" src="https://github.com/user-attachments/assets/118b14fd-c305-43e8-b04c-05569fa850c5" />
+<img width="959" height="565" alt="image" src="https://github.com/user-attachments/assets/22b3bfc1-acf7-47e5-a154-ef6f85fe63f0" />
 
 6. Testing the Deployment
 The website was accessed through its public S3 endpoint.
 Website URL: http://cs651-studyboard.s3-website.us-east-2.amazonaws.com/
 The Home page was verified to load with its custom styling and navigation.
+
 Screenshot 4: The deployed StudyBoard Home page in a web browser.
+<img width="959" height="565" alt="image" src="https://github.com/user-attachments/assets/d059de52-9bdb-4b5d-b5e1-e9461f9713eb" />
 
 7. Issues Encountered and Solutions
 Issue: Missing CSS and JavaScript
