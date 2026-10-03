@@ -27,7 +27,8 @@ The build generated a dist directory containing the website files and supporting
 4.	Selected the US East (Ohio) Region.
 5.	Configured the bucket for static website hosting.
 Screenshot 1: AWS S3 bucket overview.
-![alt](url)
+<img width="960" height="600" alt="image" src="https://github.com/user-attachments/assets/2f3ba1e0-7fe9-4084-a5d8-cd209ae6c780" />
+
 
 
 4. Configuring Static Website Hosting
