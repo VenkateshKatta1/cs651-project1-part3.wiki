@@ -1,6 +1,7 @@
 AWS S3 Bucket Setup — Part 3
 
 1. Project Overview
+
 Project: CS651 Project 1 — StudyBoard
 Deployment Platform: Amazon Web Services (AWS)
 AWS Service: Amazon S3
