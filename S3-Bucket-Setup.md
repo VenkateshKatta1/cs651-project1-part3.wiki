@@ -53,7 +53,7 @@ Website URL: http://cs651-studyboard.s3-website.us-east-2.amazonaws.com/
 The Home page was verified to load with its custom styling and navigation.
 
 Screenshot 4: The deployed StudyBoard Home page in a web browser.
-<img width="959" height="565" alt="image" src="https://github.com/user-attachments/assets/d059de52-9bdb-4b5d-b5e1-e9461f9713eb" />
+<img width="959" height="564" alt="image" src="https://github.com/user-attachments/assets/99113f4c-89e6-4f0e-a400-a4c68ce2176a" />
 
 7. Issues Encountered and Solutions
 Issue: Missing CSS and JavaScript
