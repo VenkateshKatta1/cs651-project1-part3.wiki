@@ -58,13 +58,14 @@ Screenshot 4: The deployed StudyBoard Home page in a web browser.
 7. Issues Encountered and Solutions
 Issue: Missing CSS and JavaScript
 During the initial deployment, only the three HTML files were uploaded to the S3 bucket. The website loaded, but its custom styling and navigation were missing.
+
 Solution:
 We uploaded the complete contents of the production dist directory, including the CSS, JavaScript, React assets and supporting folders. After refreshing the browser, the custom styling and navigation appeared correctly.
 
 8. AWS Cost Discussion
 Amazon S3 pricing depends on the amount of data stored, requests and data transfer. Costs can vary by AWS Region and account eligibility for free usage.
-Actual AWS cost: [Enter the amount displayed in AWS Billing.]
-Billing date: [Enter the date.]
+Actual AWS cost: USD 0.00
+Billing period: October 1 - October 31, 2026
 The deployment uses S3 static website hosting rather than a continuously running EC2 instance, eliminating the need for a dedicated web server.
 
 9. Conclusion
