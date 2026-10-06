@@ -3,9 +3,13 @@ AWS S3 Bucket Setup — Part 3
 1. Project Overview
 
 Project: CS651 Project 1 — StudyBoard
+
 Deployment Platform: Amazon Web Services (AWS)
+
 AWS Service: Amazon S3
+
 AWS Region: US East (Ohio), us-east-2
+
 S3 Bucket Name: cs651-studyboard
 
 Deployed Website:
