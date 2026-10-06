@@ -175,4 +175,3 @@ The deployment demonstrates how a frontend application containing HTML, CSS, Jav
 The final website is publicly accessible and includes the latest StudyBoard frontend updates and images.
 Live Website:
 http://cs651-studyboard.s3-website.us-east-2.amazonaws.com/
-```
