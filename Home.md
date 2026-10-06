@@ -19,3 +19,5 @@ http://cs651-studyboard.s3-website.us-east-2.amazonaws.com/
 ## GitHub Repository
 
 https://github.com/VenkateshKatta1/cs651-project1-part3
+
+AI use: Claude (Anthropic), ChatGPT (OpenAI) and GitHub Copilot helped plan the deployment steps, work through code and commands, check AWS prices and limits, and draft and edit this documentation. We ran every command, made every console change and took every screenshot ourselves.
