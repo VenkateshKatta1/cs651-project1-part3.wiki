@@ -31,7 +31,7 @@ We prepared the production files in Visual Studio Code using the following comma
 ```bash
 npm install
 npm run build
-
+```
 The build generated a dist directory containing the website files and supporting assets.
 
 **3. Creating the S3 Bucket**
