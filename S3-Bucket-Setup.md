@@ -45,7 +45,7 @@ The uploaded content includes:
 •	The assets, css and js directories
 
 Screenshot 3: S3 bucket Objects tab showing the uploaded website files and folders.
-<img width="959" height="565" alt="image" src="https://github.com/user-attachments/assets/22b3bfc1-acf7-47e5-a154-ef6f85fe63f0" />
+<img width="959" height="563" alt="image" src="https://github.com/user-attachments/assets/d2dfcecd-a494-4e65-af3e-6c55cb66e30d" />
 
 6. Testing the Deployment
 The website was accessed through its public S3 endpoint.
