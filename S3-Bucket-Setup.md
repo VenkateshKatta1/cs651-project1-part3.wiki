@@ -42,7 +42,7 @@ The contents of the production dist directory were uploaded to the root of the S
 The uploaded content includes:
 •	index.html, about.html and contact.html
 •	The app and login directories
-•	The assets, css and js directories
+•	The assets, images, css and js directories
 
 Screenshot 3: S3 bucket Objects tab showing the uploaded website files and folders.
 <img width="959" height="563" alt="image" src="https://github.com/user-attachments/assets/d2dfcecd-a494-4e65-af3e-6c55cb66e30d" />
